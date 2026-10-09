@@ -61,7 +61,7 @@ Use it to deploy any script to your device, directly from GitHub or from local f
    1. Run it, optionally mark as `Run at Startup`
 
 ```
-https://raw.githubusercontent.com/michalk-k/shelly-scripts/main/scripts/manifest.json
+https://raw.githubusercontent.com/michal-bartak/shelly-scripts/main/scripts/manifest.json
 ```
 ---
 </details>
